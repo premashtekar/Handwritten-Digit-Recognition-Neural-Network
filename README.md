@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="social-preview.png" alt="Handwritten Digit Recognition banner" width="100%">
+<img src="https://user78347.na.imgto.link/public/20261218/2a5abd8e6f4dccd4f63c3bbc-social-preview.avif" alt="Handwritten Digit Recognition banner" width="100%">
 
 # Handwritten Digit Recognition
 
